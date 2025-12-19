@@ -15,7 +15,14 @@ from dotenv import load_dotenv
 load_dotenv()
 
 app = Flask(__name__)
-CORS(app)
+CORS(app, resources={
+    r"/api/*": {
+        "origins": [
+            "http://localhost:8000",  # Local development
+            "https://bhavish-portfolio-kbm2.vercel.app/"  # Your Vercel URL
+        ]
+    }
+})
 
 # API configuration
 API_PREFIX = '/api'
