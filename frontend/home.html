@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="home-container">
+        <nav class="navbar">
+            <div class="navbar-brand">
+                <svg width="40" height="40" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M30 5L50 15V35L30 45L10 35V15L30 5Z" stroke="url(#gradient)" stroke-width="2" fill="none"/>
+                    <defs>
+                        <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <h2>Portfolio</h2>
+            </div>
+            <div class="navbar-actions">
+                <span class="user-info">Welcome, <strong id="userName"></strong></span>
+                <button class="btn-logout" onclick="logout()">Logout</button>
+            </div>
+        </nav>
+
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1 id="portfolioName">Portfolio Owner Name</h1>
+                <p id="portfolioTagline">Full Stack Developer | Designer | Creator</p>
+            </div>
+        </section>
+
+        <div class="content-grid">
+            <div class="card">
+                <h3>📚 About Me</h3>
+                <p id="aboutText">
+                    I am a passionate developer with expertise in building modern web applications. 
+                    I love creating innovative solutions and learning new technologies.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>💼 Skills</h3>
+                <p id="skillsText">
+                    • Frontend: HTML, CSS, JavaScript, React<br>
+                    • Backend: Python, Flask, Node.js<br>
+                    • Database: MongoDB, PostgreSQL, MySQL<br>
+                    • Tools: Git, Docker, AWS
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🎓 Education</h3>
+                <p id="educationText">
+                    Bachelor's Degree in Computer Science<br>
+                    Graduated with honors<br>
+                    Specialized in Software Engineering
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🚀 Experience</h3>
+                <p id="experienceText">
+                    5+ years of professional experience in web development.<br>
+                    Worked on multiple enterprise-level projects.<br>
+                    Led teams and mentored junior developers.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🏆 Projects</h3>
+                <p id="projectsText">
+                    • E-commerce Platform - Full-stack application<br>
+                    • Task Management System - React & Node.js<br>
+                    • Portfolio Website - Modern UI/UX<br>
+                    • API Development - RESTful services
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>📧 Contact</h3>
+                <p id="contactText">
+                    Email: <span id="userEmail"></span><br>
+                    LinkedIn: linkedin.com/in/yourprofile<br>
+                    GitHub: github.com/yourprofile<br>
+                    Twitter: @yourhandle
+                </p>
+            </div>
+        </div>
+
+        <div id="message" class="message"></div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="home.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="auth-card">
+            <div class="logo-section">
+                <div class="logo-circle">
+                    <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M30 5L50 15V35L30 45L10 35V15L30 5Z" stroke="url(#gradient)" stroke-width="2" fill="none"/>
+                        <defs>
+                            <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <h1>Create Account</h1>
+                <p class="subtitle">Join us and explore the portfolio</p>
+            </div>
+
+            <form id="registerForm" class="auth-form" style="display: block;">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required placeholder="John Doe">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required placeholder="you@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required placeholder="••••••••">
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <input type="password" id="confirmPassword" name="confirmPassword" required placeholder="••••••••">
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    <span class="btn-text">Create Account</span>
+                    <div class="loader" style="display: none;"></div>
+                </button>
+
+                <div class="divider">
+                    <span>OR</span>
+                </div>
+
+                <p class="switch-auth">
+                    Already have an account? <a href="index.html" class="link">Sign in</a>
+                </p>
+            </form>
+
+            <form id="otpForm" class="auth-form" style="display: none;">
+                <div class="otp-info">
+                    <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="40" cy="40" r="38" stroke="url(#gradient2)" stroke-width="2"/>
+                        <path d="M40 20V40L50 50" stroke="url(#gradient2)" stroke-width="3" stroke-linecap="round"/>
+                        <defs>
+                            <linearGradient id="gradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <h2>Verify Your Email</h2>
+                    <p>We've sent a 6-digit code to your email</p>
+                </div>
+
+                <div class="form-group">
+                    <label for="otp">Enter OTP</label>
+                    <input type="text" id="otp" name="otp" required placeholder="000000" maxlength="6" pattern="[0-9]{6}">
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    <span class="btn-text">Verify Email</span>
+                    <div class="loader" style="display: none;"></div>
+                </button>
+
+                <p class="switch-auth">
+                    <a href="#" id="resendOtp" class="link">Resend OTP</a>
+                </p>
+            </form>
+
+            <div id="message" class="message"></div>
+        </div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="register.js"></script>
+</body>
+</html>
